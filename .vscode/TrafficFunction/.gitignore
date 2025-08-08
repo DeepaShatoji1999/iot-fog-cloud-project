@@ -1,16 +1,22 @@
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Virtual env
+# Ignore virtual environment
 .venv/
 venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS system files
+.DS_Store
+
+# VS Code settings
+.vscode/
 
 # Logs
 *.log
 
-# OS files
-.DS_Store
-
-# Jupyter
-.ipynb_checkpoints/
+# Environment variables file
+.env
