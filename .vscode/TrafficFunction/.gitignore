@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+venv/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
